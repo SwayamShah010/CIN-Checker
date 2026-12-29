@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIN and LLPIN Checker</title>
+</head>
+<body>
+  <main>
+    <header><h1>CIN and LLPIN Checker</h1>
+    <p>Check the format of an company CIN or LLP number and see what each part means. Your input stays in this browser.</p>
+    <p class="guide-title">A CIN has 21 characters in six parts:</p>
+    <ol class="strip"><li class="s0"><b>U</b><span>Listing</span></li><li class="s1"><b>74999</b><span>Industry</span></li><li class="s2"><b>MH</b><span>State</span></li><li class="s3"><b>2019</b><span>Year</span></li><li class="s4"><b>PTC</b><span>Type</span></li><li class="s5"><b>123456</b><span>Reg. number</span></li></ol></header>
+    <div class="tabs" role="tablist" aria-label="Ways to check">
+      <button type="button" role="tab" id="tab-list" aria-controls="list-panel">Paste a list</button>
+      <button type="button" role="tab" id="tab-one" aria-controls="form-panel">Check one</button>
+      <button type="button" role="tab" id="tab-file" aria-controls="file-panel">Upload CSV</button>
+    </div>
+    <div class="panel" role="tabpanel" id="form-panel" aria-labelledby="tab-one">
+    <form id="form">
+      <label for="cin">CIN or LLPIN</label>
+      <div class="row">
+        <input id="cin" autocomplete="off" spellcheck="false" placeholder="U74999MH2019PTC123456">
+        <button>Check CIN</button>
+        <button type="button" id="clear" class="plain">Clear</button>
+      </div>
+      <div class="row" id="samples"><span>Try a sample:</span>
+        <button type="button" class="link" data-cin="U74999MH2019PTC123456">Valid</button>
+        <button type="button" class="link" data-cin="U74999ZZ2019PTC123456">With warning</button>
+        <button type="button" class="link" data-cin="U74999MH2019PTC12345O">With error</button>
+      </div>
+    </form>
+    <section id="result" aria-live="polite"></section>
+    </div>
+    <div class="panel" role="tabpanel" id="list-panel" aria-labelledby="tab-list">
+    <section aria-labelledby="bulk-title">
+      <h2 id="bulk-title">Check a list</h2>
+      <label for="bulk">Paste one CIN or LLPIN on each line</label>
+      <textarea id="bulk" rows="8" placeholder="L17110MH1973PLC019786&#10;AAA-1234" spellcheck="false"></textarea>
+      <div class="row">
+        <button type="button" id="bulk-run">Check all</button>
+        <button type="button" id="bulk-export" class="plain" disabled>Download results</button>
+      </div>
+      <p id="bulk-summary" role="status"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="bulk results"><table class="results" id="bulk-rows" hidden><thead></thead><tbody></tbody></table></div>
+    </section>
+    </div>
+    <div class="panel" role="tabpanel" id="file-panel" aria-labelledby="tab-file">
+    <section aria-labelledby="csv-title">
+      <h2 id="csv-title">Check a CSV file</h2>
+      <label for="file">Upload a CSV file (first row must be column headings)</label>
+      <div class="row">
+        <input type="file" id="file" accept=".csv,.tsv,text/csv">
+        <label id="column-wrap" hidden>CIN column <select id="column"></select></label>
+      </div>
+      <div class="row">
+        <button type="button" id="csv-run">Check all</button>
+        <button type="button" id="csv-export" class="plain" disabled>Download results</button>
+      </div>
+      <p id="csv-summary" role="status"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="csv results"><table class="results" id="csv-rows" hidden><thead></thead><tbody></tbody></table></div>
+    </section>
+    </div>
+    <details id="reference">
+      <summary>Reference: state / RoC codes and company types</summary>
+      <p id="updated"></p>
+      <div id="codes"></div>
+    </details>
+    <footer>This tool checks structure only. It does not confirm that a company is registered, active or compliant. For official verification, use the <a href="https://www.mca.gov.in" target="_blank" rel="noopener">Ministry of Corporate Affairs portal</a>.</footer>
+  </main>
+  <script type="module" src="/src/ui/main.ts"></script>
+</body>
+</html>

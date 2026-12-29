@@ -1,0 +1,261 @@
+{
+  "lastUpdated": "2026-12-29",
+  "officiallyVerified": false,
+  "stateCodes": {
+    "AN": {
+      "name": "Andaman and Nicobar Islands",
+      "status": "secondary"
+    },
+    "AP": {
+      "name": "Andhra Pradesh",
+      "status": "secondary"
+    },
+    "AR": {
+      "name": "Arunachal Pradesh",
+      "status": "secondary"
+    },
+    "AS": {
+      "name": "Assam",
+      "status": "secondary"
+    },
+    "BR": {
+      "name": "Bihar",
+      "status": "secondary"
+    },
+    "CH": {
+      "name": "Chandigarh",
+      "status": "secondary"
+    },
+    "DL": {
+      "name": "Delhi",
+      "status": "secondary"
+    },
+    "GA": {
+      "name": "Goa",
+      "status": "secondary"
+    },
+    "GJ": {
+      "name": "Gujarat",
+      "status": "secondary"
+    },
+    "HP": {
+      "name": "Himachal Pradesh",
+      "status": "secondary"
+    },
+    "HR": {
+      "name": "Haryana",
+      "status": "secondary"
+    },
+    "JH": {
+      "name": "Jharkhand",
+      "status": "secondary"
+    },
+    "JK": {
+      "name": "Jammu and Kashmir",
+      "status": "secondary"
+    },
+    "KA": {
+      "name": "Karnataka",
+      "status": "secondary"
+    },
+    "KL": {
+      "name": "Kerala",
+      "status": "secondary"
+    },
+    "LD": {
+      "name": "Lakshadweep",
+      "status": "secondary"
+    },
+    "MH": {
+      "name": "Maharashtra",
+      "status": "secondary"
+    },
+    "ML": {
+      "name": "Meghalaya",
+      "status": "secondary"
+    },
+    "MN": {
+      "name": "Manipur",
+      "status": "secondary"
+    },
+    "MP": {
+      "name": "Madhya Pradesh",
+      "status": "secondary"
+    },
+    "MZ": {
+      "name": "Mizoram",
+      "status": "secondary"
+    },
+    "NL": {
+      "name": "Nagaland",
+      "status": "secondary"
+    },
+    "PB": {
+      "name": "Punjab",
+      "status": "secondary"
+    },
+    "PY": {
+      "name": "Puducherry",
+      "status": "secondary"
+    },
+    "RJ": {
+      "name": "Rajasthan",
+      "status": "secondary"
+    },
+    "SK": {
+      "name": "Sikkim",
+      "status": "secondary"
+    },
+    "TN": {
+      "name": "Tamil Nadu",
+      "status": "secondary"
+    },
+    "TR": {
+      "name": "Tripura",
+      "status": "secondary"
+    },
+    "UP": {
+      "name": "Uttar Pradesh",
+      "status": "secondary"
+    },
+    "WB": {
+      "name": "West Bengal",
+      "status": "secondary"
+    },
+    "PN": {
+      "name": "Maharashtra (RoC Pune)",
+      "status": "secondary"
+    },
+    "CT": {
+      "name": "Chhattisgarh",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "CG": {
+      "name": "Chhattisgarh",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "OR": {
+      "name": "Odisha",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "OD": {
+      "name": "Odisha",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "TG": {
+      "name": "Telangana",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "TS": {
+      "name": "Telangana",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "UR": {
+      "name": "Uttarakhand",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "UK": {
+      "name": "Uttarakhand",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "UT": {
+      "name": "Uttarakhand",
+      "status": "secondary",
+      "note": "Variant codes; sources disagree on which are current"
+    },
+    "DD": {
+      "name": "Daman and Diu",
+      "status": "unverified"
+    },
+    "DN": {
+      "name": "Dadra and Nagar Haveli",
+      "status": "unverified"
+    },
+    "DC": {
+      "name": "RoC Delhi-II",
+      "status": "unverified",
+      "note": "New office from 16 Feb 2026; code seen in one secondary source only"
+    },
+    "MR": {
+      "name": "RoC Mumbai-II",
+      "status": "unverified",
+      "note": "New office from 16 Feb 2026; code seen in one secondary source only"
+    },
+    "ME": {
+      "name": "RoC Nagpur",
+      "status": "unverified",
+      "note": "New office from 16 Feb 2026; code seen in one secondary source only"
+    },
+    "UW": {
+      "name": "RoC Uttar Pradesh-II",
+      "status": "unverified",
+      "note": "New office from 16 Feb 2026; code seen in one secondary source only"
+    },
+    "WR": {
+      "name": "RoC Kolkata-II",
+      "status": "unverified",
+      "note": "New office from 16 Feb 2026; code seen in one secondary source only"
+    }
+  },
+  "companyTypes": {
+    "PTC": {
+      "name": "Private limited company",
+      "status": "secondary"
+    },
+    "PLC": {
+      "name": "Public limited company",
+      "status": "secondary"
+    },
+    "OPC": {
+      "name": "One Person Company",
+      "status": "secondary"
+    },
+    "NPL": {
+      "name": "Not-for-profit (Section 8) company",
+      "status": "secondary"
+    },
+    "FTC": {
+      "name": "Private subsidiary of a foreign company",
+      "status": "secondary"
+    },
+    "GOI": {
+      "name": "Central government company",
+      "status": "secondary"
+    },
+    "SGC": {
+      "name": "State government company",
+      "status": "secondary"
+    },
+    "ULL": {
+      "name": "Public unlimited company",
+      "status": "secondary"
+    },
+    "ULT": {
+      "name": "Private unlimited company",
+      "status": "secondary"
+    },
+    "FLC": {
+      "name": "Financial lease company",
+      "status": "unverified",
+      "note": "Sources describe this code differently"
+    },
+    "GAP": {
+      "name": "Public guarantee/association company",
+      "status": "unverified",
+      "note": "Sources describe this code differently"
+    },
+    "GAT": {
+      "name": "Private guarantee/association company",
+      "status": "unverified",
+      "note": "Sources describe this code differently"
+    }
+  }
+}
